@@ -7,7 +7,7 @@
 
 <h2>📺Certifications</h2>
 
-- [Google Cybersecurity Professional](https://www.coursera.org/programs/omcp-google-cybersecurity-iii-9y6y8/professional-certificates/google-cybersecurity?collectionId=gzIoD)
+- [Google Cybersecurity Professional](https://coursera.com)
 
 <h2> 🤳 Connect with me:</h2>
 
