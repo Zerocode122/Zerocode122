@@ -1,6 +1,6 @@
 <h1>Hi, I'm Jerry! </h1>
 
-<h2>👨‍💻 Cybersecurity Projects:</h2>
+<h2>👨‍💻 Frontend Development Projects:</h2>
 
 - [Active Directory Home Lab](https://github.com/Zerocode122/LABURL)
 - [Hello World](https://github.com/Zerocode122/LABURL)
